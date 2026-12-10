@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Translate compact artifacts between Solana memo envelopes and EVM calldata records.
+Turn `key=value` lines into a hashed JSON record with an `evm` object and a hex dump of the input as `calldata`, and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not bridge, parse memos or ABI-encode.
 
 ## User flow
 

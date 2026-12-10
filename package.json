@@ -1,6 +1,27 @@
 {
   "name": "sol-evm-bytebridge",
   "version": "0.1.0",
+  "description": "Static browser tool that turns key=value lines (chainId, creator, message) into a SHA-256 hashed JSON record with an evm object and a hex dump of the input as calldata, with a byte meter against Solana's 4,096-byte v1 limit. Not a bridge: no memo parsing and no ABI encoding.",
+  "keywords": [
+    "solana",
+    "evm",
+    "hex",
+    "sha256",
+    "transaction-v1",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/sol-evm-bytebridge/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/sol-evm-bytebridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/sol-evm-bytebridge/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "sol-evm-bytebridge"
-abstract: "Translate compact artifacts between Solana memo envelopes and EVM calldata records."
+abstract: "Static browser tool that turns key=value lines (chainId, creator, message) into a SHA-256 hashed JSON record with an evm object and a hex dump of the input as calldata, with a byte meter against Solana's 4,096-byte v1 limit. Not a bridge: no memo parsing and no ABI encoding."
 repository-code: "https://github.com/nirholas/sol-evm-bytebridge"
-url: "https://three.ws"
+url: "https://nirholas.github.io/sol-evm-bytebridge/"
 authors:
   - name: three.ws
     website: "https://three.ws"
